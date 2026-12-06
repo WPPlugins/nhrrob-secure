@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'nhrrob/secure',
-        'pretty_version' => 'v2.3.0',
-        'version' => '2.3.0.0',
-        'reference' => 'eb265ffb91080ce0c2c7ac07f4a1857256833abb',
+        'pretty_version' => 'v2.4.0',
+        'version' => '2.4.0.0',
+        'reference' => '81f02344fcb49e0d2eff4c4ded7bd591bc04d21a',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,9 +11,9 @@
     ),
     'versions' => array(
         'nhrrob/secure' => array(
-            'pretty_version' => 'v2.3.0',
-            'version' => '2.3.0.0',
-            'reference' => 'eb265ffb91080ce0c2c7ac07f4a1857256833abb',
+            'pretty_version' => 'v2.4.0',
+            'version' => '2.4.0.0',
+            'reference' => '81f02344fcb49e0d2eff4c4ded7bd591bc04d21a',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
